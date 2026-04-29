@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropSense AI | L-Net Plant Diagnosis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CropSense AI</h1>
+            <p>Sustainable Multi-crop Disease Detection (L-Net)</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <input type="file" id="imageInput" accept="image/*" hidden>
+                <label for="imageInput" class="upload-btn">📸 Select Leaf Image</label>
+                <div id="previewContainer" class="hidden">
+                    <img id="imagePreview" src="" alt="Preview">
+                </div>
+                <button id="predictBtn" class="primary-btn" disabled>Analyze with L-Net</button>
+            </div>
+
+            <div id="resultSection" class="result-card hidden">
+                <h3>Diagnosis Result</h3>
+                <div class="result-item"><strong>Disease:</strong> <span id="resLabel">-</span></div>
+                <div class="result-item"><strong>Confidence:</strong> <span id="resConf">-</span>%</div>
+                <div class="result-item"><strong>Recommendation:</strong> <p id="resRec">-</p></div>
+                <a id="cloudLink" href="#" target="_blank" class="link">View in Cloud Database</a>
+            </div>
+
+            <div id="loader" class="loader hidden">Analyzing leaf patterns...</div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
